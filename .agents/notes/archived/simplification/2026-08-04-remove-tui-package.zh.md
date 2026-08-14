@@ -1,6 +1,7 @@
 # Agent Note: 移除 TUI 包
 
 Status: implemented
+Archived: 2026-08-14
 
 [English](2026-08-04-remove-tui-package.md) | 中文
 

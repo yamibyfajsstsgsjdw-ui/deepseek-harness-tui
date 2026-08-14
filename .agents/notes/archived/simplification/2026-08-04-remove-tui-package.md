@@ -1,6 +1,7 @@
 # Agent Note: Remove the TUI package
 
 Status: implemented
+Archived: 2026-08-14
 
 English | [中文](2026-08-04-remove-tui-package.zh.md)
 
